@@ -90,12 +90,6 @@ Uses standard responsive practices with Tailwind CSS grid and flex utilities.
 
 ---
 
-## 👨‍💻 Author
-
-Roman Hossen
-
----
-
 ## 📃 License
 
 This project is created for learning purposes.
