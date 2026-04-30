@@ -1,5 +1,4 @@
 # 🎯 A-6 DigiTools
-Website link : https://digitools-platform-bd.netlify.app/
 A modern and responsive **DigitalTools** built using **React.js**.
 Users can browse digital products, view features, add items to the cart, and manage their purchases easily with a clean and user-friendly interface.
 
