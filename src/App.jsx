@@ -12,7 +12,7 @@ import Pricing from "./Components/Pricing/Pricing";
 import Tansform from "./Components/Tansfrom/Tansform";
 
 const getData = async () => {
-  const res = await fetch("/Data.json");
+  const res = await fetch(`${import.meta.env.BASE_URL}Data.json`);
   return res.json();
 };
 const CardData = getData();
